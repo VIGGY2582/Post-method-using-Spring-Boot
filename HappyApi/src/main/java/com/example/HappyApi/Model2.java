@@ -9,15 +9,15 @@ public class Model2 {
     }
 
     public void setName(String name){
-        name = this.name;
+        this.name = name;
     }
 
-    public String getName(){
+    public String getColour(){
         return colour;
     }
 
     public void setColour(String colour){
-        colour = this.colour;
+        this.colour = colour;
     }
 
 }
