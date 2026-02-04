@@ -1,23 +1,23 @@
 package com.example.HappyApi;
 
 public class Model2 {
-    private String name ;
-    private String colour;
+    private String husband ;
+    private String wife;
 
-    public String getName(){
-        return name;
+    public String getHusband(){
+        return husband;
     }
 
-    public void setName(String name){
-        this.name = name;
+    public void setHusband(String husband){
+        this.husband = husband;
     }
 
-    public String getColour(){
-        return colour;
+    public String getWife(){
+        return wife;
     }
 
-    public void setColour(String colour){
-        this.colour = colour;
+    public void setWife(String wife){
+        this.wife = wife;
     }
 
 }
